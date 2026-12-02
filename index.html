@@ -80,7 +80,7 @@ footer{border-top:1px solid var(--line);margin-top:10px;padding-top:18px;font-si
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <p class="email"><a href="mailto:alice.marikan@gmail.com">Email</a><br>
+    <p class="email"><a href="#contact" id="em">Email</a><br>
       <a href="https://orcid.org/0009-0007-9474-7461">ORCID</a></p>
   </div>
 </aside>
@@ -146,11 +146,19 @@ footer{border-top:1px solid var(--line);margin-top:10px;padding-top:18px;font-si
 
   <section id="contact">
     <h2>Contact</h2>
-    <p>I'm always happy to hear from those working on the Malay language and its varieties, dialectology, and sociolinguistics. You can reach me at <a href="mailto:alice.marikan@gmail.com">alice.marikan@gmail.com</a>.</p>
+    <p>I'm always happy to hear from those working on the Malay language and its varieties, dialectology, and sociolinguistics.</p>
+    <p>Email: alice.marikan [at] gmail [dot] com</p>
   </section>
 
   <footer>© 2026 Alice Marikan</footer>
 </main>
 </div>
+<script>
+{
+  const u = "alice.marikan", d = "gmail" + "." + "com";
+  const el = document.getElementById("em");
+  if (el) el.href = "mai" + "lto:" + u + "@" + d;
+}
+</script>
 </body>
 </html>
